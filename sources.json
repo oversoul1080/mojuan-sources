@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "name": "墨卷书源",
+  "sources": [
+    {
+      "type": "engine",
+      "engine": "copymanga",
+      "name": "拷贝漫画",
+      "kind": "comic",
+      "config": {
+        "id": "copymanga",
+        "name": "拷贝漫画",
+        "baseUrl": "https://api.copy202601.com/",
+        "fallbackBaseUrls": [
+          "https://api.copy202512.com/"
+        ],
+        "referer": "https://www.manga-copy.com/",
+        "imgReferer": "https://m.relamanhua.org/",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "type": "engine",
+      "engine": "copymanga_novel",
+      "name": "拷贝轻小说",
+      "kind": "novel",
+      "config": {
+        "id": "copymanga_novel",
+        "name": "拷贝轻小说",
+        "baseUrl": "https://api.copy202601.com/",
+        "fallbackBaseUrls": [
+          "https://api.copy202512.com/"
+        ],
+        "referer": "https://www.manga-copy.com/",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "type": "engine",
+      "engine": "ehentai",
+      "name": "E-Hentai",
+      "kind": "comic",
+      "needsMagic": true,
+      "config": {
+        "id": "ehentai",
+        "name": "E-Hentai",
+        "baseUrl": "https://e-hentai.org",
+        "site": "eh",
+        "cookie": "",
+        "imgReferer": "https://e-hentai.org/",
+        "ua": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+        "note": "site 填 eh（表站）或 ex（里站）；里站要在书源详情里粘贴 Cookie（ipb_member_id / ipb_pass_hash / igneous）"
+      }
+    },
+    {
+      "type": "engine",
+      "engine": "jmcomic",
+      "name": "禁漫天堂",
+      "kind": "comic",
+      "config": {
+        "id": "jmcomic",
+        "name": "禁漫天堂",
+        "baseUrl": "https://comic18j-kiki.com/",
+        "proxyMode": "direct"
+      }
+    }
+  ]
+}
