@@ -6,7 +6,7 @@
 https://github.com/oversoul1080/mojuan-sources/blob/main/sources.json
 ```
 
-私密仓库需要访问权限。在 [GitHub 创建细粒度令牌](https://github.com/settings/personal-access-tokens/new)，仅选择此仓库，授予 Contents 只读权限。将令牌粘贴到 App 独立的令牌框，再点「导入」。每次手动更新时需要重新输入令牌。也可以登录 GitHub 下载原始 JSON，使用「文件导入」。
+公开地址无需填写令牌。也可以下载原始 JSON，使用「文件导入」。
 
 ## 配置
 
